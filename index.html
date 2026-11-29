@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurant</title>
+<meta name="description" content="Restaurant">
+<meta name="theme-color" content="#14532d">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="demo" id="demo" hidden>Projet de démonstration Faso Build. Les noms, prix et avis sont fictifs.</div>
+<header class="top">
+  <a class="brand" id="brand" href="#accueil"></a>
+  <nav aria-label="Navigation principale">
+    <a href="#menu">Menu</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+  <div class="hero" id="accueil">
+    <h1 id="nom"></h1>
+    <p id="slogan"></p>
+    <a class="btn" id="cta">Commander sur WhatsApp</a>
+  </div>
+  <section class="sec" id="menu"><h2>Notre menu</h2><div id="menu-liste"></div></section>
+  <section class="sec" id="apropos"><h2>À propos</h2><p id="apropos-texte"></p></section>
+  <section class="sec" id="galerie" hidden><h2>Galerie</h2><div class="galerie" id="galerie-liste"></div></section>
+  <section class="sec" id="avis" hidden><h2>Avis des clients</h2><div id="avis-liste"></div></section>
+  <section class="sec contact" id="contact">
+    <h2>Contact</h2>
+    <p id="adresse"></p>
+    <p id="horaires"></p>
+    <p>Téléphone : <a class="lien" id="appel"></a></p>
+    <p><a class="lien" id="carte">Voir sur Google Maps</a></p>
+  </section>
+</main>
+<footer id="pied"></footer>
+<a class="wa-float" id="wa-float">💬 Commander</a>
+<noscript><p style="padding:16px">Activez JavaScript pour afficher ce site.</p></noscript>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
