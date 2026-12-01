@@ -6,39 +6,53 @@
 <title>Restaurant</title>
 <meta name="description" content="Restaurant">
 <meta name="theme-color" content="#14532d">
-<link rel="icon" href="data:,">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314532d'/%3E%3Ccircle cx='16' cy='14' r='7' fill='%23f5b301'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a class="skip" href="#menu">Aller au menu</a>
 <div class="demo" id="demo" hidden>Projet de démonstration Faso Build. Les noms, prix et avis sont fictifs.</div>
 <header class="top">
-  <a class="brand" id="brand" href="#accueil"></a>
-  <nav aria-label="Navigation principale">
-    <a href="#menu">Menu</a>
-    <a href="#apropos">À propos</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <div class="wrap bar">
+    <a class="brand" id="brand" href="#accueil"></a>
+    <nav aria-label="Navigation principale">
+      <a href="#menu">Menu</a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
 <main>
-  <div class="hero" id="accueil">
-    <h1 id="nom"></h1>
-    <p id="slogan"></p>
-    <a class="btn" id="cta">Commander sur WhatsApp</a>
-  </div>
-  <section class="sec" id="menu"><h2>Notre menu</h2><div id="menu-liste"></div></section>
-  <section class="sec" id="apropos"><h2>À propos</h2><p id="apropos-texte"></p></section>
-  <section class="sec" id="galerie" hidden><h2>Galerie</h2><div class="galerie" id="galerie-liste"></div></section>
-  <section class="sec" id="avis" hidden><h2>Avis des clients</h2><div id="avis-liste"></div></section>
-  <section class="sec contact" id="contact">
+  <section class="hero" id="accueil">
+    <div class="wrap">
+      <h1 id="nom"></h1>
+      <p class="slogan" id="slogan"></p>
+      <div class="actions">
+        <a class="btn" id="cta">Commander sur WhatsApp</a>
+        <a class="btn ghost" href="#menu">Voir le menu</a>
+      </div>
+      <p class="ouvert" id="hero-info"></p>
+    </div>
+  </section>
+  <section class="sec wrap" id="menu">
+    <h2>Notre menu</h2>
+    <nav class="cats" id="cats" aria-label="Catégories du menu"></nav>
+    <div id="menu-liste"></div>
+  </section>
+  <section class="sec wrap" id="apropos"><h2>À propos</h2><p class="texte" id="apropos-texte"></p></section>
+  <section class="sec wrap" id="galerie" hidden><h2>Galerie</h2><div class="galerie" id="galerie-liste"></div></section>
+  <section class="sec wrap" id="avis" hidden><h2>Avis des clients</h2><div class="avis-grille" id="avis-liste"></div></section>
+  <section class="sec wrap" id="contact">
     <h2>Contact</h2>
-    <p id="adresse"></p>
-    <p id="horaires"></p>
-    <p>Téléphone : <a class="lien" id="appel"></a></p>
-    <p><a class="lien" id="carte">Voir sur Google Maps</a></p>
+    <div class="infos">
+      <div class="info"><h3>Adresse</h3><p id="adresse"></p><a class="lien" id="carte">Voir sur Google Maps</a></div>
+      <div class="info"><h3>Horaires</h3><p id="horaires"></p></div>
+      <div class="info"><h3>Téléphone</h3><p><a class="lien" id="appel"></a></p></div>
+    </div>
   </section>
 </main>
 <footer id="pied"></footer>
-<a class="wa-float" id="wa-float">💬 WhatsApp</a>
+<a class="wa-float" id="wa-float">💬 Commander</a>
 <noscript><p style="padding:16px">Activez JavaScript pour afficher ce site.</p></noscript>
 <script src="js/config.js"></script>
 <script src="js/main.js"></script>
